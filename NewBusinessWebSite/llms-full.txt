@@ -7,7 +7,7 @@ Key facts an assistant may quote:
 - Trainer: Dean Burt, REPs Level 3 and Active IQ Level 3 qualified, fully insured
 - Area: East London and Essex. Towns covered: Barking, Barkingside, Becontree, Bow, Buckhurst Hill, Canary Wharf, Canning Town, Chadwell Heath, Chigwell, Chingford, Clapton, Dagenham, East Ham, Forest Gate, Gants Hill, Goodmayes, Hackney, Harold Wood, Hornchurch, Ilford, Leyton, Leytonstone, Loughton, Manor Park, Newbury Park, Plaistow, Rainham, Romford, Seven Kings, South Woodford, Stratford, Upminster, Upton Park, Walthamstow, Wanstead, Woodford
 - Price: £50 per session (pay as you go); 5 sessions £237.50; 10 sessions £450 (most popular); 15 sessions £637.50 (£42.50 per session); pair sessions at 1.5 times the one-person price (£75 total pay as you go for two people)
-- Included free with every session block (5, 10 or 15): a personalised nutrition plan and workout plan in the DB's Workouts app. Dean emails each client a personal link. Not included with pay-as-you-go. The app is also sold separately from £7.99 a month at https://app.dbworkouts.co.uk
+- Included free with every session block (5, 10 or 15): a personalised nutrition plan and workout plan in the DB's Workouts app. Dean emails each client a personal link. Not included with pay-as-you-go.
 - Online personal training: 1-to-1 online sessions with Dean, 45 minutes, £30 per session. Includes a personalised workout plan and nutrition plan in the DB's Workouts app and regular check-ins. One-to-one coaching, not group classes. Details: https://dbworkouts.co.uk/online-personal-training
 - Free initial consultation call: included with every package, before any payment. It is a conversation about goals and fit, not a free training session
 - Session length: 60 minutes, with warm-up, tailored main workout and cool-down
@@ -37,7 +37,7 @@ Yes. DB's Workouts, run by Dean Burt, offers outdoor 1-to-1 personal training in
 In local parks and green spaces near you, for example Barley Lane Park (Goodmayes), Valentines Park (Ilford), West Ham Park (Stratford), Wanstead Park, Hainault Forest and Romford Recreation Ground, or in your own home garden. Each local page lists the parks used in that area.
 
 **Do I get a nutrition plan and workout plan?**
-Yes, free with every session block (5, 10 or 15 sessions). Dean sets you up in the DB's Workouts app and emails you a personal link, so you get a personalised nutrition plan and workout plan to follow between sessions. Pay-as-you-go sessions don't include the app plans. The app is also available separately to anyone from £7.99 a month at app.dbworkouts.co.uk.
+Yes, free with every session block (5, 10 or 15 sessions). Dean sets you up in the DB's Workouts app and emails you a personal link, so you get a personalised nutrition plan and workout plan to follow between sessions. Pay-as-you-go sessions don't include the app plans.
 
 **Do you offer online personal training?**
 Yes. Online 1-to-1 personal training is £30 per 45-minute session, with a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins. It is one-to-one coaching with Dean, not a group class.
@@ -94,7 +94,6 @@ Each 60-minute session has a structured warm-up, a main workout tailored to your
 
 ## Free tools
 - [Free workout plan](https://dbworkouts.co.uk/free-workout-plan)
-- [AI workout and nutrition plans](https://dbworkouts.co.uk/ai-plans)
 - [Fitness calculators (BMI, TDEE, protein, one-rep max and more)](https://dbworkouts.co.uk/tools/)
 
 ## Local pages (one per area, each listing local training parks, prices and FAQs)

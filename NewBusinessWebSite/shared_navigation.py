@@ -15,6 +15,7 @@ TRAINING = [
     ('/pair-personal-training-east-london', 'Pair sessions'),
     ('/mobile-sports-massage-east-london', 'Mobile sports massage'),
     ('/online-personal-training', 'Online personal training'),
+    ('/pricing#plan-only', 'Online plan only, £60/month'),
 ]
 MORE = [('/blog', 'Blog'), ('/tools', 'Free fitness tools'), ('/contact', 'Contact Dean')]
 

@@ -571,7 +571,7 @@ HUB_PAGE = {
 PRICE_CARDS = (
     '<div class="seo-prices"><article><p class="seo-kicker">TRAIN ONLINE</p><h3>Online 1-to-1 session</h3>'
     '<p class="seo-price">£30<span> / 45-min session</span></p>'
-    '<p>Includes your workout and nutrition plan in the app and regular check-ins.</p>'
+    '<p>Minimum 4 sessions a month. Includes your workout and nutrition plan in the app and regular check-ins. Plan only, with no sessions: £60 a month.</p>'
     '<a href="/contact" class="seo-text-link">Book a free consultation call ↗</a></article>'
     '<article><p class="seo-kicker">PREFER IN PERSON?</p><h3>Outdoor pay as you go</h3>'
     '<p class="seo-price">£50<span> / 60-min session</span></p>'
@@ -746,7 +746,7 @@ def common_top(page, hub=False):
 <p class="seo-note">{note}</p></div>
 <figure class="seo-hero-photo"><img src="/pics/optimized/dean-portrait.webp" alt="Dean Burt, REPs Level 3 personal trainer at DB’s Workouts" width="599" height="800" fetchpriority="high" decoding="async" style="object-position:{pos}"><figcaption><span>{escape(cap_k)}</span><strong>{escape(cap_s)}</strong></figcaption></figure>
 </div></section>
-<div class="seo-trust"><div class="seo-wrap"><a href="/testimonials"><b>5.0 ★★★★★</b><span>70 Google reviews</span></a><span><b>£30 a session</b>45-minute 1-to-1 online</span><span><b>Plans in the app</b>Workout and nutrition, with check-ins</span><span><b>Free consultation call</b>A conversation with Dean</span></div></div>
+<div class="seo-trust"><div class="seo-wrap"><a href="/testimonials"><b>5.0 ★★★★★</b><span>70 Google reviews</span></a><span><b>£30 a session</b>45-minute 1-to-1 online</span><span><b>Plan only £60/month</b>Workout and nutrition, no sessions</span><span><b>Free consultation call</b>A conversation with Dean</span></div></div>
 <div class="seo-wrap seo-content" id="overview"><aside class="seo-quick"><h2>Quick answer</h2><p>{text(page["quick"])}</p></aside>
 '''
 
